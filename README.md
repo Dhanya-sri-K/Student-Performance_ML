@@ -207,30 +207,3 @@ Your browser should open automatically. If not, open the URL shown in the termin
 6. **Model accuracy** — View training metrics for all models.  
 
 To retrain without the terminal, click **Train / Retrain models** in the sidebar.
-
-### Troubleshooting
-
-| Issue | Solution |
-|-------|----------|
-| `Model not found` on predict | Run `python -m src.train` or use the sidebar train button |
-| `students.csv` missing | Run `python scripts/generate_data.py` |
-| Port already in use | Run `streamlit run app.py --server.port 8502` |
-| Package errors | Ensure the virtual environment is activated, then reinstall requirements |
-
-### Using your own data (optional)
-Replace `data/students.csv` with anonymized institutional data that includes the same column names and types, then rerun **Step 4** (if regenerating) and **Step 5** to retrain models.
-
----
-
-## Submission notes (Round 2 assignment)
-
-For assignment delivery:
-1. Push this project to a **public GitHub** repository with this README.
-2. Record a **Loom** video covering: self-introduction, problem explanation, methodology summary, and a live demo of the dashboard (EDA, training, prediction, recommendations, comparisons).
-3. Ensure reviewers can reproduce the app using the setup steps above.
-
----
-
-## Author and license
-
-Built as a practical ML assignment project demonstrating prediction, visualization, and decision-support for education. Dataset is synthetic for demonstration; replace with real anonymized data only where permitted by your institution’s data policy.
