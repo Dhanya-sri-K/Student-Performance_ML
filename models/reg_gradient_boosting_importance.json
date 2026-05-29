@@ -1,0 +1,17 @@
+{
+  "study_hours": 0.35157261510045035,
+  "attendance_percent": 0.1575884025708245,
+  "previous_score": 0.13336105019496172,
+  "assignments_completed_percent": 0.05393301659249226,
+  "tutoring": 0.05367053332858339,
+  "parental_education_High School": 0.053057152762691906,
+  "sleep_hours": 0.049456590886719935,
+  "parental_education_PhD": 0.03192615018197859,
+  "extracurricular": 0.02693954815177532,
+  "parental_education_Master": 0.023319396592826152,
+  "lunch_type_Free/Reduced": 0.019861799005414994,
+  "lunch_type_Standard": 0.01902978413678798,
+  "parental_education_Some College": 0.013555090906926795,
+  "internet_access": 0.007399438723708066,
+  "gender_Male": 0.002229454999255047
+}
